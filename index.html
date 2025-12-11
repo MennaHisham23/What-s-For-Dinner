@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> What's For Dinner</title>
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<!-- #####################################StartNavBar############################################ -->
+ <nav class="navbar navbar-style py-3 bg-white">
+        <div class="my-container px-4 d-flex align-items-center justify-content-between align-items-center">
+            <div class="d-flex align-items-center justify-content-center gap-2">
+                <div class="icon-utensils d-flex justify-content-center  align-items-center">
+                    <i class="fa-solid fa-utensils " style="color: #ffffff;"></i>
+                </div>
+                <div class="d-flex flex-column justify-content-center nav-text">
+                    <h4 class="navbar-brand mb-0 title-responsive d-flex justify-content-center align-items-center">What's For Dinner</h4>
+                    <p class="text-secondary  meal-style mt-0 mb-0">Your daily meal inspiration</p>
+                </div>
+            </div>
+
+            <!-- Desktop Icons -->
+            <div class="icons-nav d-none  d-md-flex align-items-center gap-3">
+                <i class="fa-solid fa-bookmark fa-xl " ></i>
+                <i class="fa-solid fa-clock-rotate-left fa-xl " ></i>
+                <i class="fa-solid fa-gear fa-xl"></i>
+                <img src="./images/avatar-4.jpg" alt="" class="image-profile">
+            </div>
+
+            
+            <button class="btn btn-link btn-hover d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars fs-4"></i>
+        </button>
+            
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="  collapse d-md-none pt-2 border-top mt-2 w-100 " id="mobileMenu">
+      <div class="container">
+        <ul class="list-unstyled p-2 ">
+            <li class="mb-2 d-flex align-items-center text-saved">
+                <i class="fa-solid fa-bookmark me-2 fa-lg"></i> Saved Recipes
+            </li>
+            <li class="mb-2 d-flex align-items-center text-saved">
+                <i class="fa-solid fa-clock-rotate-left me-2 fa-lg"></i> Recent
+            </li>
+            <li class="mb-2 d-flex align-items-center text-saved">
+                <i class="fa-solid fa-gear me-2 fa-lg"></i> Settings
+            </li>
+            <li class="d-flex align-items-center text-saved">
+                <img src="./images/avatar-4.jpg" alt="" class="image-profiles me-2 "> Profile
+            </li>
+        </ul>
+        </div>
+    </div>
+</nav>
+<!--############################## End NavBar################################### -->
+
+<!--############################## Start reciepe################################### -->
+<main>
+  <section>
+<div class="my-container">
+  <!-- +++++++++++++++++(Reciepy 1 )++++++++++++++++++++++++ -->
+  <div class="recipe-card d-flex flex-nowrap bg-white mt-3  ">
+    <div class="row g-4">
+      <div class="col-12 col-lg-5">
+        <div class="recipe-img  ">
+          <img id="recipeImage" src="./images/Vegetable Curry.avif"alt=""/>
+          <!-- badge-top -->
+          <div class="badge-top d-flex align-items-center gap-1">
+            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+            <p id="rating" class="fw-bolder m-0">4.9</p>
+            <span id="reviews" class="text-muted review">(512 reviews)</span>
+
+          </div>
+          <!-- badge-bottom -->
+           <div class="badge-bottom d-flex justify-content-around align-items-center text-center">
+            <div class="badge-item">
+              <i class="fa-solid fa-clock" style="color: #FF6900;"></i>
+              <span class="badge-title">Prep Time</span>
+              <p id="prepTime"  class="badge-text">90 min</p>
+            </div>
+            <div class="badge-item">
+             <i class="fa-solid fa-fire-burner" style="color:#FB2C36;"></i>
+              <span class="badge-title">Cook Time</span>
+              <p id="cookTime"class="badge-text">12 min</p>
+            </div>
+
+            <div class="badge-item">
+              <i class="fa-solid fa-users" style="color: #2B7FFF;"></i>
+              <span  class="badge-title">Servings</span>
+              <p id="servings" class="badge-text">2 people</p>
+            </div>
+
+
+
+           </div>
+        </div>
+      </div>
+      <div class="col-12 col-lg-7">
+        <div class="container-reciep">
+        <div class="spans d-flex  gap-2 ">
+          <span id="recipeDifficulty" class="easy ">Easy</span>
+          <span id="recipeCuisine" class="Asian">Asian</span>
+        </div>
+        <div class="heading-reciep d-flex justify-content-between align-items-center  ">
+          <div>
+          <h2 id="recipeTitle" class="fw-bolder">Vegetable Curry</h2>
+          <p id="recipeDescription" class="text-muted">Hearty vegetarian curry with coconut milk</p>
+          </div>
+          <div class=" d-flex gap-2 justify-content-center align-items-center">
+             <i class="fa-solid fa-bookmark icons-share d-flex justify-content-center align-items-center"style="color: #F54A00;" ></i>
+             <i class="fa-solid fa-share-nodes icons-share d-flex justify-content-center align-items-center" style="color: #F54A00;"></i>
+          </div>
+
+        </div>
+        <div class="extented d-flex gap-2 justify-content-start align-items-center">
+             <i class="fa-solid fa-triangle-exclamation fa-lg d-flex justify-content-center align-items-center" style="color:#FB2C36;"></i>
+             <div class="extended-text">
+              <h5>Extended Preparation Time</h5>
+              <p >This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+             </div>
+
+        </div>
+        <!-- nav and tabs -->
+         <div >
+          <ul class=" row nav justify-content-center flex-w mt-5" id="recipeNav" role="tablist">
+  <li class="nav-item col-3 fs-sm-6" role="presentation">
+    <button class="nav-link active"  data-bs-toggle="tab" data-bs-target="#ingredientsTab" type="button" role="tab" aria-controls="buying" aria-selected="true">
+      <i class="fa-solid fa-list-check"></i>Ingredients
+    </button>
+  </li>
+  <li class="nav-item col-3 fs-sm-6" role="presentation">
+    <button class="nav-link"  data-bs-toggle="tab" data-bs-target="#instructionsTab" type="button" role="tab" aria-controls="selling" aria-selected="false">
+      <i class="fa-solid fa-book-open"></i>Instructions
+    </button>
+  </li>
+  <li class="nav-item col-3 fs-sm-6" role="presentation">
+    <button class="nav-link"  data-bs-toggle="tab" data-bs-target="#nutritionTab" type="button" role="tab" aria-controls="renting" aria-selected="false">
+      <i class="fa-solid fa-chart-pie"></i>Nutrition
+    </button>
+  </li>
+  <li class="nav-item col-3 fs-sm-6" role="presentation">
+    <button class="nav-link"  data-bs-toggle="tab" data-bs-target="#chefTab" type="button" role="tab" aria-controls="investing" aria-selected="false">
+     <i class="fa-solid fa-lightbulb"></i>Chef's tips
+    </button>
+  </li>
+  
+</ul>
+<hr class="separator">
+<!-- Tab Content -->
+      <div class="tab-content">
+     <div class="tab-pane fade active show"id="ingredientsTab">
+      <div class="ingrediant-card">
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">1</div>
+        <div class="ingredient-text text-muted fs-6">2 potatoes, cubed</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">2</div>
+        <div class="ingredient-text text-muted fs-6">1 cauliflower, florets</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">3</div>
+        <div class="ingredient-text text-muted fs-6">2 carrots, sliced</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">4</div>
+        <div class="ingredient-text text-muted fs-6">1 can chickpeas</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">5</div>
+        <div class="ingredient-text text-muted fs-6">400ml coconut milk</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">6</div>
+        <div class="ingredient-text text-muted fs-6">3 tablespoons curry powder</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">7</div>
+        <div class="ingredient-text text-muted fs-6">1 onion, diced</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">8</div>
+        <div class="ingredient-text text-muted fs-6">3 cloves garlic, minced</div>
+      </div>
+
+      <div class="ingredient-item d-flex justify-content-start align-items-center gap-2 pb-2">
+        <div class="ingredient-number d-flex justify-content-center align-items-center ">9</div>
+        <div class="ingredient-text text-muted fs-6">Fresh spinach</div>
+      </div>
+
+      
+     </div>
+     </div>
+     </div>
+     <!-- //////////////////////////////// -->
+     <div class="tab-content">
+     <div class="tab-pane fade"id="instructionsTab">
+      <div class="insruction-card">
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-3 pb-3">
+        <div class="insruction-number   "> 1</div>
+        <div class="insruction-text text-muted ">Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.</div>
+      </div>
+
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-2 pb-3">
+        <div class="insruction-number d-flex justify-content-center align-items-center  ">2</div>
+        <div class="insruction-text text-muted ">Add potatoes and carrots, cook for 5 minutes.</div>
+      </div>
+
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-2 pb-3">
+        <div class="insruction-number d-flex justify-content-center align-items-center ">3</div>
+        <div class="insruction-text text-muted ">Pour in coconut milk and 1 cup water. Bring to simmer.</div>
+      </div>
+
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-2 pb-3">
+        <div class="insruction-number d-flex justify-content-center align-items-center ">4</div>
+        <div class="insruction-text text-muted ">Add cauliflower and chickpeas. Cook for 20 minutes until vegetables are tender.</div>
+      </div>
+
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-2 pb-3">
+        <div class="insruction-number ">5</div>
+        <div class="insruction-text text-muted ">Stir in fresh spinach and cook until wilted.</div>
+      </div>
+
+      <div class="insruction-item d-flex justify-content-start align-items-center gap-2 pb-3">
+        <div class="insruction-number  ">6</div>
+        <div class="insruction-text text-muted ">Serve hot over basmati rice or with naan bread.</div>
+      </div>
+
+     </div>
+
+         </div>
+         </div>
+         <!-- ///////////////////////////////////////////////////// -->
+          <div class="tab-content">
+             <div class="tab-pane fade"id="nutritionTab">
+              <div class="row">
+                <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                        <i class="fa-solid fa-fire fire-icon d-flex align-items-center justify-content-center" style="color: #F54A00;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Calories</p>
+                        </div>
+                        <h5 id="calories" class="m-0  cal-text">380 kcal</h5>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                       <i class="fa-solid fa-dumbbell dumbel-icon d-flex align-items-center justify-content-center" style="color:#155DFC;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Protein</p>
+                        </div>
+                        <h5 id="protein" class="m-0  cal-text">14g</h5>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                       <i class="fa-solid fa-wheat-awn wheat-icon d-flex align-items-center justify-content-center" style="color:#D08700;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Carbohydrates</p>
+                        </div>
+                        <h5 id="carbs" class="m-0  cal-text">48g</h5>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                        <i class="fa-solid fa-droplet drop-icon d-flex align-items-center justify-content-center" style="color: #E7000B;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Fat</p>
+                        </div>
+                        <h5 id="fat" class="m-0  cal-text">16g</h5>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                       <i class="fa-solid fa-seedling seed-icon d-flex align-items-center justify-content-center " style="color: #00A63E;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Fiber</p>
+                        </div>
+                        <h5 id="fiber" class="m-0  cal-text">12g</h5>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6 pt-4">
+                  <div class="nutrion-card ">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex justify-content-center align-items-center gap-2">
+                        <i class="fa-solid fa-cube cube-icon d-flex align-items-center justify-content-center" style="color: #E60076;"></i>
+                        <p class=" m-0 mx-auto calorise-text">Sodium</p>
+                        </div>
+                        <h5 id="Sodium" class="m-0  cal-text">480mg</h5>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+             </div>
+             <!--//////////////////////////////////////////////////////////  -->
+             <div class="tab-content">
+             <div class="tab-pane fade"id="chefTab">
+              <div class="mt-4">
+              <div class="card-chef d-flex justify-content-start align-items-center gap-2 ">
+                <i class="fa-solid fa-circle-check" style="color:#E17100;"></i>
+                <p class="m-0 chef-paragraph">Add vegetables in order of cooking time needed</p>
+              </div>
+              </div>
+               <div class="mt-3">
+              <div class="card-chef d-flex justify-content-start align-items-center gap-2 ">
+                <i class="fa-solid fa-circle-check" style="color:#E17100;"></i>
+                <p class="m-0 chef-paragraph">Adjust curry powder amount to taste</p>
+              </div>
+              </div>
+               <div class="mt-3">
+              <div class="card-chef d-flex justify-content-start align-items-center gap-2 ">
+                <i class="fa-solid fa-circle-check" style="color:#E17100;"></i>
+                <p class="m-0 chef-paragraph">Use full-fat coconut milk for creamier curry</p>
+              </div>
+              </div>
+                <div class="mt-3">
+              <div class="card-chef d-flex justify-content-start align-items-center gap-2 ">
+                <i class="fa-solid fa-circle-check" style="color:#E17100;"></i>
+                <p class="m-0 chef-paragraph">Add protein like tofu or paneer if desired</p>
+              </div>
+              </div>
+          </div>
+      </div>
+
+    </div>
+    </div>
+<hr class="my-4">
+<div class=" text-center mb-4 d-flex justify-content-start align-items-center gap-2">
+  <button onclick="randomRecipe()"id="tryBtn" class="btn btn-try"><i class="fa-solid fa-rotate" style="color: #ffffff;"></i>  Try Another Recipe</button>
+</div>
+  </div>
+</div>
+</div>
+</div>
+</section>
+</main>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
